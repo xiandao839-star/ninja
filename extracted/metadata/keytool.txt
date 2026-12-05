@@ -1,0 +1,14 @@
+Signer #1:
+
+Certificate #1:
+Owner: C=GB
+Issuer: C=GB
+Serial number: 6d733e8c
+Valid from: Sun Dec 07 07:44:29 UTC 2025 until: Thu Dec 01 07:44:29 UTC 2050
+Certificate fingerprints:
+	 SHA1: E2:96:37:33:01:38:14:22:78:4D:1D:8D:28:BC:CA:86:CB:AC:4B:39
+	 SHA256: 3E:EF:D1:DB:3C:C3:AB:7B:02:FA:2A:1F:DA:CD:AA:B4:82:41:93:1E:7F:23:B4:EB:F8:C7:EB:4C:60:77:26:E4
+Signature algorithm name: SHA256withRSA
+Subject Public Key Algorithm: 2048-bit RSA key
+Version: 3
+

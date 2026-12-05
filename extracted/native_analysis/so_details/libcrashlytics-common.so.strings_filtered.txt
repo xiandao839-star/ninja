@@ -1,0 +1,155 @@
+syscall
+mprotect
+pthread_key_create
+pread64
+ptrace
+mmap
+socket
+fflush
+pthread_key_delete
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_byte_array_writer.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/posix/process_info_linux.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/process/process_memory_linux.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_handler_lib/../../../../third_party/crashpad/handler/linux/crash_report_exception_handler.cc
+Handler Client SetPtracer
+/system/bin/linker
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/file/file_reader.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_thread_name_list_writer.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/linux/process_reader_linux.cc
+/system/bin/linker64
+/proc/self/exe
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_handler_lib/../../../../third_party/crashpad/handler/crash_report_upload_thread.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/minidump/minidump_string_list_reader.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/posix/scoped_dir.cc
+no ptrace
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_exception_writer.cc
+AuthenticAMD
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_thread_writer.cc
+PtraceBroker ReadMemory
+/proc/%d/mem
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/minidump/minidump_annotation_reader.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/linux/proc_task_reader.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_handler_lib/../../../../third_party/crashpad/handler/handler_main.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/util/numeric/in_range_cast.h
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/linux/memory_map.cc
+com/google/firebase/crashlytics/ndk/CrashpadMain
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_context_writer.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/linux/thread_snapshot_linux.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_client/../../../../third_party/crashpad/client/settings.cc
+https://crashpad.chromium.org/
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_handler_lib/../../../../third_party/crashpad/handler/user_stream_data_source.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_annotation_writer.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_client/../../../../third_party/crashpad/client/crash_report_database.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/file/output_stream_file_writer.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/net/http_transport_socket.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/crashpad_types/crashpad_info_reader.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/crashpad_types/image_annotation_reader.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/process/process_memory.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_file_writer.cc
+/dev/urandom
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/elf/module_snapshot_elf.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/minidump/minidump_simple_string_dictionary_reader.cc
+duplicate key 
+https://crashpad.chromium.org/bug/new
+/proc/%d/maps
+(anonymous namespace)
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_handler_lib/../../../../third_party/crashpad/util/numeric/in_range_cast.h
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_handler_lib/../../../../third_party/crashpad/handler/linux/exception_handler_server.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_handle_writer.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/linux/system_snapshot_linux.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/file/directory_reader_posix.cc
+open /dev/urandom
+invalid ptrace scope
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_simple_string_dictionary_writer.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_string_writer.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_rva_list_writer.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_system_info_writer.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/file/file_io.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/file/file_seeker.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/file/string_file.cc
+Crashpad.HandlerCrash.ExceptionCode.Android
+/proc/%d/status
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_handler_lib/../../../../third_party/crashpad/handler/minidump_to_upload_parameters.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_memory_writer.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/linux/process_snapshot_linux.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/linux/exception_snapshot_linux.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/file/filesystem_posix.cc
+Unknown ptrace scope
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_writer_util.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/elf/elf_dynamic_array_reader.h
+/sys/devices/system/cpu/cpu%d/cpufreq/scaling_cur_freq
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/file/file_io_posix.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/posix/scoped_mmap.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_module_crashpad_info_writer.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_unloaded_module_writer.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/linux/cpu_context_linux.cc
+no kernel version
+ has duplicate key 
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/elf/elf_dynamic_array_reader.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/memory_snapshot_generic.h
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/elf/elf_image_reader.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/util/numeric/in_range_cast.h
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_client/../../../../third_party/crashpad/client/prune_crash_reports.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/process/process_memory_range.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_writable.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/minidump/process_snapshot_minidump.cc
+/proc/%d/stat
+TODO(scottmg): chunked response read
+/system/bin
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/file/file_writer.cc
+PtraceBroker GetThreadInfo
+reserved key 
+/proc/sys/kernel/yama/ptrace_scope
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/linux/auxiliary_vector.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/linux/ptrace_client.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/stream/zlib_output_stream.cc
+/proc/meminfo
+ requires KEY=VALUE
+/sys/devices/system/cpu/online
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_client/../../../../third_party/crashpad/client/crash_report_database_generic.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/linux/proc_stat_reader.cc
+/proc/%d/task
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/net/http_body_gzip.cc
+/sys/devices/system/cpu/cpu%d/cpufreq/scaling_max_freq
+Copyright 2018 The Crashpad Authors
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/linux/socket.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/linux/ptracer.cc
+/sys/class/power_supply/battery/capacity
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_minidump/../../../../third_party/crashpad/minidump/minidump_module_writer.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/memory_snapshot.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/posix/signals.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/mini_chromium_base/../../../../third_party/mini_chromium/base/files/scoped_file.cc
+/proc/%d/task/%d/comm
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/minidump/module_snapshot_minidump.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/sanitized/sanitization_information.cc
+PtraceBroker Attach
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/linux/scoped_ptrace_attach.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/net/http_multipart_builder.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/stream/base94_output_stream.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/thread/thread_posix.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/mini_chromium_base/../../../../third_party/mini_chromium/base/rand_util.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/misc/paths_linux.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/net/url.cc
+      --annotation=KEY=VALUE  set a process annotation in each crash report
+      --attachment=FILE_PATH  attach specified file to each crash report
+                              at the time of the crash
+      --database=PATH         store the crash report database at PATH
+      --initial-client-fd=FD  a socket connected to a client.
+      --monitor-self-annotation=KEY=VALUE
+                              when uploading crash report, don't add
+      --no-rate-limit         don't rate limit crash uploads
+      --url=URL               send crash reports to this Breakpad server URL,
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/util/linux/auxiliary_vector.h
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/linux/debug_rendezvous.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_snapshot/../../../../third_party/crashpad/snapshot/posix/timezone.cc
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_client/../../../../third_party/crashpad/client/crashpad_client_linux.cc
+/proc/%d/auxv
+/home/runner/work/firebase-android-sdk/firebase-android-sdk/firebase-crashlytics-ndk/src/main/jni/crashpad/crashpad_util/../../../../third_party/crashpad/util/misc/time_linux.cc
+N12_GLOBAL__N_116itanium_demangle21CtorVtableSpecialNameE
+N12_GLOBAL__N_116itanium_demangle22ElaboratedTypeSpefTypeE
+/system/bin/app_process64
+/dev/ashmem/RELRO:
+http://
+https://
+Android (8490178, based on r450784d) clang version 14.0.6 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4106c30add4418f6)
+.gnu.hash

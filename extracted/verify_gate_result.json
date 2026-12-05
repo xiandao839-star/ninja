@@ -1,0 +1,89 @@
+{
+  "apk": "Ninja Kernel (1.3.0).apk",
+  "total_zip_files": 1153,
+  "dex_files": [
+    "classes.dex",
+    "classes2.dex",
+    "classes3.dex",
+    "classes4.dex"
+  ],
+  "so_files": [
+    "lib/arm64-v8a/libcrashlytics-common.so",
+    "lib/arm64-v8a/libcrashlytics-handler.so",
+    "lib/arm64-v8a/libcrashlytics-trampoline.so",
+    "lib/arm64-v8a/libcrashlytics.so",
+    "lib/arm64-v8a/libnative-lib.so",
+    "lib/arm64-v8a/libp2.a1.b.so",
+    "lib/arm64-v8a/libt1.b3.a.so"
+  ],
+  "assets_files": [
+    "assets/dexopt/baseline.prof",
+    "assets/dexopt/baseline.profm"
+  ],
+  "res_raw_files_in_zip": [],
+  "res_raw_files_in_apktool": [
+    "ar_ahead.mp3",
+    "ar_behind.mp3",
+    "ar_left.mp3",
+    "ar_right.mp3",
+    "en_ahead.mp3",
+    "en_behind.mp3",
+    "en_left.mp3",
+    "en_right.mp3",
+    "firebase_common_keep.xml",
+    "firebase_crashlytics_keep.xml",
+    "splash.wav"
+  ],
+  "uses_permissions_count": 22,
+  "uses_permissions": [
+    "android.permission.INTERNET",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "android.permission.MANAGE_EXTERNAL_STORAGE",
+    "android.permission.READ_PHONE_STATE",
+    "android.permission.SYSTEM_ALERT_WINDOW",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+    "android.permission.QUERY_ALL_PACKAGES",
+    "android.permission.VIBRATE",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.DOWNLOAD_WITHOUT_NOTIFICATION",
+    "com.android.vending.CHECK_LICENSE",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.WAKE_LOCK",
+    "com.google.android.c2dm.permission.RECEIVE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "com.google.android.providers.gsf.permission.READ_GSERVICES",
+    "com.android.cncarsgh.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "custom_permissions": [
+    "com.android.cncarsgh.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "java_files_count": 9493,
+  "app_java_files_count": 21,
+  "smali_files_count": 16522,
+  "smali_dirs": [
+    "smali",
+    "smali_classes2",
+    "smali_classes3",
+    "smali_classes4"
+  ],
+  "jadx_total_classes": 7339,
+  "jadx_error_count": 35,
+  "jadx_error_rate_pct": 0.4769,
+  "jadx_exit_code": 3,
+  "checks": {
+    "dex_count_matches_smali_dirs": true,
+    "so_list_matches_unzip": true,
+    "assets_list_matches_unzip": true,
+    "uses_permissions_match_100pct": true,
+    "custom_permissions_match_100pct": true,
+    "java_src_non_empty": true,
+    "apktool_out_non_empty": true,
+    "espview_smali_backup_exists": true
+  },
+  "all_checks_passed": true
+}

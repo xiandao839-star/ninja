@@ -1,0 +1,29 @@
+# Full 100% extracted source (including androidx/kotlin/google/smali/res) is packaged in releases/NinjaKernel_1.3.0_full_source.zip
+# Ignore bulky third-party library sources & raw smali/res trees in git tracking while keeping app core source & audit artifacts tracked.
+extracted/java_src/*
+!extracted/java_src/sources/
+extracted/java_src/sources/*
+!extracted/java_src/sources/com/
+extracted/java_src/sources/com/*
+!extracted/java_src/sources/com/ninjakernel/
+!extracted/java_src/sources/p000a/
+!extracted/java_src/sources/np/
+!extracted/java_src/sources/p114p3/
+!extracted/java_src/sources/p145u3/
+
+extracted/apktool_out/*
+!extracted/apktool_out/AndroidManifest.xml
+!extracted/apktool_out/res/
+extracted/apktool_out/res/*
+!extracted/apktool_out/res/values/
+extracted/apktool_out/res/values/*
+!extracted/apktool_out/res/values/strings.xml
+!extracted/apktool_out/res/layout/
+extracted/apktool_out/res/layout/*
+!extracted/apktool_out/res/layout/layout_version.xml
+!extracted/apktool_out/res/layout/layout_login.xml
+!extracted/apktool_out/res/layout/layout_main.xml
+!extracted/apktool_out/res/layout/esp_layout.xml
+!extracted/apktool_out/res/layout/execuation_mode_popup.xml
+!extracted/apktool_out/res/layout/game_versions_selection_popup.xml
+!extracted/apktool_out/res/layout/language_popup.xml

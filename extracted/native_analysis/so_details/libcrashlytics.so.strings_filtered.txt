@@ -1,0 +1,15 @@
+JNI_OnLoad
+syscall
+fflush
+pthread_key_delete
+pthread_key_create
+()Lcom/google/firebase/crashlytics/FirebaseCrashlytics;
+(anonymous namespace)
+setCustomKey
+Initializing native crash handling %s.
+com/google/firebase/crashlytics/ndk/JniNativeApi
+com/google/firebase/crashlytics/FirebaseCrashlytics
+N12_GLOBAL__N_116itanium_demangle21CtorVtableSpecialNameE
+N12_GLOBAL__N_116itanium_demangle22ElaboratedTypeSpefTypeE
+Android (8490178, based on r450784d) clang version 14.0.6 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4106c30add4418f6)
+.gnu.hash

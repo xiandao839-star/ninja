@@ -1,0 +1,3 @@
+0000000000036b50 T CrashpadHandlerMain
+0000000000036eac T install_signal_handler_java
+0000000000036dbc T install_signal_handler_linker

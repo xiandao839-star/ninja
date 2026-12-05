@@ -1,0 +1,46 @@
+/system/bin/linker64
+Android
+r25b
+8937393
+Q=~xBK
+__libc_init
+__cxa_atexit
+dlopen
+dlsym
+dlerror
+__android_log_print
+libc.so
+LIBC
+libdl.so
+liblog.so
+libm.so
+libcrashlytics-trampoline
+(%s) dlsym: %s
+CrashpadHandlerMain
+usage: %s <path>
+dlopen: %s
+Android (8490178, based on r450784d) clang version 14.0.6 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4106c30add4418f6)
+Linker: LLD 14.0.6
+.preinit_array
+.init_array
+.fini_array
+.text
+.got
+.comment
+.note.android.ident
+.got.plt
+.rela.plt
+.bss
+.dynstr
+.eh_frame_hdr
+.gnu.version_r
+.interp
+.rela.dyn
+.gnu.version
+.dynsym
+.gnu.hash
+.eh_frame
+.note.gnu.build-id
+.dynamic
+.shstrtab
+.rodata

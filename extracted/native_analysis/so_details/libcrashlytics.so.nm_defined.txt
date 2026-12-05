@@ -1,0 +1,8 @@
+0000000000011544 T CrashpadHandlerMain
+0000000000010488 T external_api_dispose
+0000000000010278 T external_api_initialize
+00000000000106f8 T external_api_log
+000000000001065c T external_api_set
+0000000000010788 T external_api_set_user_id
+00000000000100f0 T JNI_Init
+00000000000100d0 T JNI_OnLoad

@@ -1,0 +1,15 @@
+                 U cacheInitial
+                 U calloc@LIBC
+                 U __cxa_atexit@LIBC
+                 U __cxa_finalize@LIBC
+                 U free@LIBC
+                 U getCacheClass
+                 U gVm
+                 U malloc@LIBC
+                 U memset@LIBC
+                 U pthread_mutex_lock@LIBC
+                 U pthread_mutex_unlock@LIBC
+                 U __stack_chk_fail@LIBC
+                 U strlen@LIBC
+                 U __strncpy_chk@LIBC
+                 U vmInterpret

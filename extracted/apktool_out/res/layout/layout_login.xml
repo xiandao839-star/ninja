@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/main_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="85.0dp" android:fillViewport="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:orientation="vertical" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/login_banner" android:layout_width="match_parent" android:layout_height="220.0dp" android:layout_marginTop="10.0dp" android:src="@drawable/login_banner" />
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dp">
+                <EditText android:textSize="18.0sp" android:id="@id/edit_username" android:nextFocusDown="@id/edit_password" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/username" android:singleLine="true" android:maxLength="60" android:inputType="textVisiblePassword" android:textAlignment="viewStart" />
+                <ImageButton android:layout_gravity="end|center" android:id="@id/button_paste" android:background="?android:selectableItemBackgroundBorderless" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/vector_paste" android:minWidth="48.0dp" android:minHeight="48.0dp" />
+                <ImageView android:layout_gravity="end|center" android:id="@id/button_clear" android:background="?android:selectableItemBackgroundBorderless" android:padding="15.0dp" android:visibility="gone" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_clear" android:minWidth="48.0dp" android:minHeight="48.0dp" />
+            </FrameLayout>
+            <EditText android:textSize="18.0sp" android:id="@id/edit_password" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/password" android:singleLine="true" android:maxLength="60" android:inputType="textPassword" android:textAlignment="viewStart" />
+            <FrameLayout android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:layout_marginBottom="15.0dp">
+                <Button android:id="@id/button_login" android:background="@drawable/login_button_background" android:layout_width="match_parent" android:layout_height="45.0dp" android:text="@string/login" />
+                <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/login_loading" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ProgressBar android:layout_gravity="center" android:id="@id/progressBar_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminateTint="@color/main_theme" />
+                    <TextView android:id="@id/tv_status" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:text="@string/authenticating" />
+                </LinearLayout>
+            </FrameLayout>
+            <TextView android:layout_gravity="center_horizontal" android:id="@id/change_execution_mode" android:background="?android:selectableItemBackground" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-7.0dp" android:text="@string/change_execution_mode" />
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <ImageButton android:layout_gravity="center" android:id="@id/telegram" android:background="?android:selectableItemBackgroundBorderless" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/vector_telegram" android:minWidth="48.0dp" android:minHeight="48.0dp" />
+        <TextView android:textColor="@color/main_theme" android:layout_gravity="center_horizontal" android:id="@id/website" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/official_website" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_version_" />
+                <TextView android:textSize="12.0sp" android:id="@id/app_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5.0dp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/core_version" />
+                <TextView android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Null" android:layout_marginStart="5.0dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

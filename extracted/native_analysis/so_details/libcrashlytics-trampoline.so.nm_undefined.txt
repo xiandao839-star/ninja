@@ -1,0 +1,6 @@
+                 U __android_log_print
+                 U __cxa_atexit@LIBC
+                 U dlerror@LIBC
+                 U dlopen@LIBC
+                 U dlsym@LIBC
+                 U __libc_init@LIBC

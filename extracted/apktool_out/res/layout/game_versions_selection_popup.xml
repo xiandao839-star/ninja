@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_bottom_sheet_rounded" android:paddingTop="20.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_gravity="center_horizontal" android:background="@drawable/bg_handle" android:layout_width="40.0dp" android:layout_height="4.0dp" android:layout_marginBottom="25.0dp" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select_game_version" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowGlobal" android:background="?selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:paddingVertical="5.0dp">
+        <com.mikhaellopez.circularimageview.CircularImageView android:layout_width="45.0dp" android:layout_height="45.0dp" android:src="@drawable/image_global" android:layout_marginStart="5.0dp" app:civ_border="false" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/main_theme_color" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/global" android:layout_weight="1.0" android:layout_marginStart="16.0dp" />
+        <CheckBox android:layout_gravity="center_vertical" android:id="@id/cbGlobal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:buttonTint="@color/main_theme" />
+    </LinearLayout>
+    <View android:background="@color/grey2" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowKorea" android:background="?selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="5.0dp">
+        <com.mikhaellopez.circularimageview.CircularImageView android:layout_width="45.0dp" android:layout_height="45.0dp" android:src="@drawable/image_korea" android:layout_marginStart="5.0dp" app:civ_border="false" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/main_theme_color" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/korea" android:layout_weight="1.0" android:layout_marginStart="16.0dp" />
+        <CheckBox android:layout_gravity="center_vertical" android:id="@id/cbKorea" android:layout_width="wrap_content" android:layout_height="wrap_content" android:buttonTint="@color/main_theme" />
+    </LinearLayout>
+    <View android:background="@color/grey2" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowVietnam" android:background="?selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="5.0dp">
+        <com.mikhaellopez.circularimageview.CircularImageView android:layout_width="45.0dp" android:layout_height="45.0dp" android:src="@drawable/image_vietnam" android:layout_marginStart="5.0dp" app:civ_border="false" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/main_theme_color" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/vietnam" android:layout_weight="1.0" android:layout_marginStart="16.0dp" />
+        <CheckBox android:layout_gravity="center_vertical" android:id="@id/cbVietnam" android:layout_width="wrap_content" android:layout_height="wrap_content" android:buttonTint="@color/main_theme" />
+    </LinearLayout>
+    <View android:background="@color/grey2" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowTaiwan" android:background="?selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="5.0dp">
+        <com.mikhaellopez.circularimageview.CircularImageView android:layout_width="45.0dp" android:layout_height="45.0dp" android:src="@drawable/image_taiwan" android:layout_marginStart="5.0dp" app:civ_border="false" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/main_theme_color" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/taiwan" android:layout_weight="1.0" android:layout_marginStart="16.0dp" />
+        <CheckBox android:layout_gravity="center_vertical" android:id="@id/cbTaiwan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:buttonTint="@color/main_theme" />
+    </LinearLayout>
+    <View android:background="@color/grey2" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowBGMI" android:background="?selectableItemBackground" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="5.0dp">
+        <com.mikhaellopez.circularimageview.CircularImageView android:layout_width="45.0dp" android:layout_height="45.0dp" android:src="@drawable/image_india" android:layout_marginStart="5.0dp" app:civ_border="false" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/main_theme_color" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/india" android:layout_weight="1.0" android:layout_marginStart="16.0dp" />
+        <CheckBox android:layout_gravity="center_vertical" android:id="@id/cbBGMI" android:layout_width="wrap_content" android:layout_height="wrap_content" android:buttonTint="@color/main_theme" />
+    </LinearLayout>
+</LinearLayout>

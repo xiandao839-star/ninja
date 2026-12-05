@@ -1,0 +1,8 @@
+_ZTSh
+pthread_key_delete
+pthread_key_create
+(anonymous namespace)
+N12_GLOBAL__N_116itanium_demangle21CtorVtableSpecialNameE
+N12_GLOBAL__N_116itanium_demangle22ElaboratedTypeSpefTypeE
+Android (7155654, based on r399163b1) clang version 11.0.5 (https://android.googlesource.com/toolchain/llvm-project 87f1315dfbea7c137aa2e6d362dbb457e388158d)
+.gnu.hash

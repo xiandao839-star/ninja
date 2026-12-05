@@ -1,0 +1,82 @@
+=== libcrashlytics-common.so ===
+  Defined dynamic symbols: 3, Undefined imports: 181, Total strings: 2291, Filtered strings: 155
+  NEEDED: ['0x0000000000000001 (NEEDED)             Shared library: [liblog.so]', '0x0000000000000001 (NEEDED)             Shared library: [libz.so]', '0x0000000000000001 (NEEDED)             Shared library: [libdl.so]', '0x0000000000000001 (NEEDED)             Shared library: [libc.so]', '0x0000000000000001 (NEEDED)             Shared library: [libm.so]']
+  JNI exports (0):
+=== libcrashlytics-handler.so ===
+  Defined dynamic symbols: 2, Undefined imports: 45, Total strings: 731, Filtered strings: 11
+  NEEDED: ['0x0000000000000001 (NEEDED)             Shared library: [liblog.so]', '0x0000000000000001 (NEEDED)             Shared library: [libz.so]', '0x0000000000000001 (NEEDED)             Shared library: [libc.so]', '0x0000000000000001 (NEEDED)             Shared library: [libm.so]', '0x0000000000000001 (NEEDED)             Shared library: [libdl.so]']
+  JNI exports (1):
+    000000000000f998 T JNI_OnLoad
+=== libcrashlytics-trampoline.so ===
+  Defined dynamic symbols: 0, Undefined imports: 6, Total strings: 46, Filtered strings: 3
+  NEEDED: ['0x0000000000000001 (NEEDED)             Shared library: [liblog.so]', '0x0000000000000001 (NEEDED)             Shared library: [libc.so]', '0x0000000000000001 (NEEDED)             Shared library: [libm.so]', '0x0000000000000001 (NEEDED)             Shared library: [libdl.so]']
+  JNI exports (0):
+=== libcrashlytics.so ===
+  Defined dynamic symbols: 8, Undefined imports: 51, Total strings: 787, Filtered strings: 15
+  NEEDED: ['0x0000000000000001 (NEEDED)             Shared library: [liblog.so]', '0x0000000000000001 (NEEDED)             Shared library: [libc.so]', '0x0000000000000001 (NEEDED)             Shared library: [libm.so]', '0x0000000000000001 (NEEDED)             Shared library: [libdl.so]']
+  JNI exports (1):
+    00000000000100d0 T JNI_OnLoad
+=== libnative-lib.so ===
+  Defined dynamic symbols: 1976, Undefined imports: 132, Total strings: 6319, Filtered strings: 78
+  NEEDED: ['0x0000000000000001 (NEEDED)             Shared library: [liblog.so]', '0x0000000000000001 (NEEDED)             Shared library: [libm.so]', '0x0000000000000001 (NEEDED)             Shared library: [libdl.so]', '0x0000000000000001 (NEEDED)             Shared library: [libc.so]']
+  JNI exports (64):
+    000000000008dc1c T Java_com_ninjakernel_cncarsgh_Activities_LoginActivity_A
+    000000000008d2d8 T Java_com_ninjakernel_cncarsgh_Activities_LoginActivity_R
+    000000000008c7ac T Java_com_ninjakernel_cncarsgh_Activities_LoginActivity_V
+    000000000008df80 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_A
+    000000000008e304 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_B
+    0000000000076d78 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_BB
+    000000000008e660 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_C
+    000000000007721c T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_CC
+    000000000008ea28 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_D
+    000000000007d5bc T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_E
+    000000000007d750 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_E2
+    000000000007efe0 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_ExecuteCmd
+    000000000007f0bc T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_ExecuteCmdwithResult
+    000000000007d8e4 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_F
+    000000000007da50 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_FMagisk
+    000000000008f4a0 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_G
+    000000000008fbb0 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_Hide
+    0000000000075c0c T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_J
+    000000000007dbbc T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_K
+    000000000007e1d8 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_KSukisu
+    000000000007ed24 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_L
+    0000000000076050 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_LL
+    0000000000078678 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_M
+    0000000000079fcc T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_MMagisk
+    000000000007bf4c T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_MSukisu
+    00000000000782cc T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_N
+    0000000000075848 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_P
+    000000000007359c T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_S
+    000000000008ed84 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_T
+    0000000000076678 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_TT
+    000000000008f11c T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_U
+    000000000007b694 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_unloadKPMModule
+    000000000007b1b4 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_unloadKPMModuleMagisk
+    000000000008d078 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_X
+    0000000000075e44 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_Y
+    00000000000776f4 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_Z
+    0000000000077b28 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_Z2
+    0000000000077e84 T Java_com_ninjakernel_cncarsgh_Activities_MainActivity_ZVis
+    0000000000074294 T Java_com_ninjakernel_view_ESP_AimbotConfig
+    0000000000073a4c T Java_com_ninjakernel_view_ESP_AimBy
+    0000000000073a3c T Java_com_ninjakernel_view_ESP_AimWhen
+    0000000000073b14 T Java_com_ninjakernel_view_ESP_BotCoverColor
+    0000000000073aec T Java_com_ninjakernel_view_ESP_BotVisibleColor
+    000000000007311c T Java_com_ninjakernel_view_ESP_BoxStyle
+    0000000000073a8c T Java_com_ninjakernel_view_ESP_BTAimBy
+    0000000000073a7c T Java_com_ninjakernel_view_ESP_BTAimWhen
+    0000000000073a5c T Java_com_ninjakernel_view_ESP_BTRange
+    0000000000073a6c T Java_com_ninjakernel_view_ESP_BTTarget
+    0000000000073ac4 T Java_com_ninjakernel_view_ESP_EnemyCoverColor
+    0000000000073a9c T Java_com_ninjakernel_view_ESP_EnemyVisibleColor
+    ... (+14 more)
+=== libp2.a1.b.so ===
+  Defined dynamic symbols: 301, Undefined imports: 38, Total strings: 1311, Filtered strings: 8
+  NEEDED: ['0x0000000000000001 (NEEDED)             Shared library: [liblog.so]', '0x0000000000000001 (NEEDED)             Shared library: [libm.so]', '0x0000000000000001 (NEEDED)             Shared library: [libdl.so]', '0x0000000000000001 (NEEDED)             Shared library: [libc.so]']
+  JNI exports (0):
+=== libt1.b3.a.so ===
+  Defined dynamic symbols: 1, Undefined imports: 15, Total strings: 4755, Filtered strings: 651
+  NEEDED: ['0x0000000000000001 (NEEDED)             Shared library: [libp2.a1.b.so]', '0x0000000000000001 (NEEDED)             Shared library: [liblog.so]', '0x0000000000000001 (NEEDED)             Shared library: [libm.so]', '0x0000000000000001 (NEEDED)             Shared library: [libdl.so]', '0x0000000000000001 (NEEDED)             Shared library: [libc.so]']
+  JNI exports (1):
+    0000000000097eb4 T JNI_OnLoad
